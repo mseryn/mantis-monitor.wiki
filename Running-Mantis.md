@@ -2,35 +2,58 @@
 
 ## General Instructions
 
+Mantis experiments are launched using the `mantis-monitor` command-line tool.  
+All runs require an active virtual environment (see [the installation instructions](url) for details) and a valid YAML configuration file.  
+
+---
+
 ## Built-in Tests
 
-Mantis ships with two built-in tests which should function on modern Linux.
+Mantis ships with two simple built-in tests designed to verify that your installation is working correctly. These tests should run on any modern Linux system.  
 
-To run these tests, first cd into the mantis-monitor directory, and ensure the mantis-venv virtual environment is active (see [the install instructions](url) for more details).
+To run them:  
+1. Activate the `mantis-venv` virtual environment.  
+2. Change directory into the `mantis-monitor` repository.  
 
 ### Test 1: Echo
 
-With the mantis-venv active, run
+Run the following:  
 
-`mantis-monitor tests/test_1_echo.yaml`
+```bash
+mantis-monitor tests/test_1_echo.yaml
+```
 
-This should result in a .csv file `test_1_echo.csv`. Opening this file will show something similar to the following:
+This will generate a CSV file named `test_1_echo.csv`. Opening the file should show a line similar to:
 
-`0,0,EchoTest,TTCCollector,0,,seconds,baseline_duration,solo,0.00097`
+```
+0,0,EchoTest,TTCCollector,0,,seconds,baseline_duration,solo,0.00097
+```
 
-This shows a test called `EchoTest` running in 0.00097 seconds. The format of this result uses the uniform data schema (UDS), Mantis's uniform data schema. For more details on the UDS, please visit its [dedicated page](url).
+This result shows a test called **EchoTest** completing in 0.00097 seconds.  
+The output format follows Mantis’s **Uniform Data Schema (UDS)**. For more details, see the [UDS documentation](url).  
+
+---
 
 ### Test 2: Sleep
 
-With the mantis-venv active, run
+Run the following:  
 
-`mantis-monitor tests/test_2_sleep.yaml`
+```bash
+mantis-monitor tests/test_2_sleep.yaml
+```
 
-This should result in a .csv file `test_2_sleep.csv`. Opening this file will show something similar to the following:
+This will generate a CSV file named `test_2_sleep.csv`. Opening the file should show output similar to:
 
+```
+0,0,SleepTest,TTCCollector,0,,seconds,baseline_duration,solo,2.0001
+```
 
-This shows a test called `EchoTest` running in 0.00097 seconds. The format of this result uses the uniform data schema (UDS), Mantis's uniform data schema. For more details on the UDS, please visit its [dedicated page](url).
+This indicates a test called **SleepTest**, where the benchmark simply sleeps for 2 seconds.  
+As with the Echo test, the results follow the **Uniform Data Schema (UDS)**. See the [UDS documentation](url) for details.  
+
+---
 
 ## The Config File: Basics
 
-For more details, please see the page on [the configuration file](url).
+Each run is defined by a YAML configuration file specifying benchmarks, collectors, and formatters.  
+For more details on the available options and examples, see the documentation on [the configuration file](url).  
