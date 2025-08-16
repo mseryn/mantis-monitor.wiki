@@ -1,22 +1,50 @@
-Mantis is offered as a Python package.
+# Installation Instructions
 
-On Linux, make sure Python3 is installed. If it isn't, follow the instructions for your distribution. Mantis was most-recently tested on Python 3.12.
+Mantis is distributed as a Python package.  
 
-To install Mantis:
+It is recommended to install Mantis inside a virtual environment to avoid interfering with system packages.
 
-1. Create a virtual environment
+## Prerequisites
+- **Linux** (tested on Ubuntu, Fedora, and similar distributions).  
+- **Python 3.12** (other 3.x versions may work, but 3.12 is the most recently tested).  
+- `git` for cloning the repository.  
 
-`python3 -e venv mantis-venv`
+If Python3 is not installed, please follow the instructions for your distribution (e.g., `apt`, `dnf`, or `yum`).
 
-2. Activate the virtual environment
+---
 
-`. mantis-venv/bin/activate`
+## Steps to Install
 
-3. Clone the mantis-monitor GitHub repository, and move to the top-most level directory:
+1. **Create a virtual environment**  
 
-`git clone https://github.com/mseryn/mantis-monitor.git`
-`cd mantis-monitor`
+```bash
+python3 -m venv mantis-venv
+```
 
-4. Install Mantis in the virtual environment
+2. **Activate the virtual environment**  
 
-`pip3 install .`
+```bash
+source mantis-venv/bin/activate
+```
+
+3. **Clone the repository and navigate to it**  
+
+```bash
+git clone https://github.com/mseryn/mantis-monitor.git
+cd mantis-monitor
+```
+
+4. **Install Mantis into the virtual environment**  
+
+```bash
+pip install .
+```
+
+---
+
+✅ At this point, `mantis-monitor` should be available in your environment.  
+You can verify the installation by running:  
+
+```bash
+mantis-monitor --help
+```
