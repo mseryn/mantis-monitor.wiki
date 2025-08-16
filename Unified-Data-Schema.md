@@ -100,7 +100,7 @@ These fields contain either:
 Mantis UDS can be exported to:
 
 - **CSV/XML**: Flattened, time series expanded or serialized inline.
-- **JSON/Parquet**: Native nested format.
+- **JSON/Parquet/DataFrames**: Native nested format.
 - **SQL**: Via relational separation of metadata and timeseries tables.
 
 ---
