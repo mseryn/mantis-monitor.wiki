@@ -8,10 +8,11 @@ Mantis keeps your experiments simple: define what to run in YAML, let Mantis coo
 
 ## Quick Links
 
-- **Install** → [Installation Instructions](./mantis_install.md)
-- **Run** → [Running Mantis](./mantis_run.md)
-- **Architecture & APIs** → [Modules Overview](./mantis_modules.md)
-- **UDS** → [Uniform Data Schema](url) *(placeholder)*
+- **Install** → [Installation Instructions](https://github.com/mseryn/mantis-monitor/wiki/Installation-Instructions)
+- **Run** → [Running Mantis](https://github.com/mseryn/mantis-monitor/wiki/Running-Mantis)
+- **Configure** → [The Config File](https://github.com/mseryn/mantis-monitor/wiki/Config-File-and-Module)
+- **Architecture & APIs** → [Modules Overview](https://github.com/mseryn/mantis-monitor/wiki/Mantis-Architecture)
+- **UDS** → [Uniform Data Schema](https://github.com/mseryn/mantis-monitor/wiki/Unified-Data-Schema) *(placeholder)*
 - **Examples** → `tests/` in the repo
 
 ---
