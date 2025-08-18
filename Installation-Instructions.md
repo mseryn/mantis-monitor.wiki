@@ -6,7 +6,7 @@ It is recommended to install Mantis inside a virtual environment to avoid interf
 
 ## Prerequisites
 - **Linux** (tested on Ubuntu, Fedora, and similar distributions).  
-- **Python 3.12** (other 3.x versions may work, but 3.12 is the most recently tested).  
+- **Python 3.12** (other >=3.7 versions may work, but 3.12 is the most recently tested).  
 - `git` for cloning the repository.  
 
 If Python3 is not installed, please follow the instructions for your distribution (e.g., `apt`, `dnf`, or `yum`).
