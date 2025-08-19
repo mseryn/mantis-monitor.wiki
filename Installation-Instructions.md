@@ -37,7 +37,7 @@ cd mantis-monitor
 4. **Install Mantis into the virtual environment**  
 
 ```bash
-pip install -m .
+pip install .
 ```
 
 ---
