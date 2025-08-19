@@ -58,7 +58,7 @@ Open the CSV; you’ll see a single-row result in the **UDS** format, e.g.
 ```
 0,0,EchoTest,TTCCollector,0,,seconds,baseline_duration,solo,0.00097
 ```
-See the [UDS docs](url) for field meanings.
+See the [UDS docs](https://github.com/mseryn/mantis-monitor/wiki/Unified-Data-Schema) for field meanings.
 
 ---
 
@@ -99,7 +99,7 @@ mantis-monitor tests/test_1_echo.yaml
 - **Collector** — adapters for profiling/telemetry tools (e.g., `perf`, `nvidia-smi`, `/proc`, IPMI).  
 - **Formatter** — writes results (CSV/JSON/Parquet/Pandas).  
 
-Read the full docs: [Modules Overview](./mantis_modules.md).
+Read the full docs: [Modules Overview](https://github.com/mseryn/mantis-monitor/wiki/Mantis-Architecture).
 
 ---
 
@@ -138,4 +138,4 @@ If you use Mantis in academic work, please cite the project. We are only on a un
 
 ## License
 
-Apache 2.0 (proposed). See `LICENSE` in the repository.
+GNU LESSER GENERAL PUBLIC LICENSE. See `LICENSE` in the repository.
