@@ -29,17 +29,10 @@ Mantis keeps your experiments simple: define what to run in YAML, let Mantis coo
 
 ## How It Works (at a glance)
 
-```mermaid
-flowchart LR
-    A[Config (YAML)] --> B[Monitor]
-    B --> C[Benchmark(s)]
-    B --> D[Collector(s)]
-    C -->|executes| B
-    D -->|measurements| E[UDS]
-    B -->|aggregate| E
-    E --> F[Formatter(s)]
-    F --> G[(CSV / JSON / Parquet / Pandas)]
-```
+<img width="413" height="880" alt="mantis-flow (1)" src="https://github.com/user-attachments/assets/9edb33e3-edbe-4c90-b90c-a5b1e4128bcc" />
+
+
+
 
 ---
 
